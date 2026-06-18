@@ -1,0 +1,19 @@
+export default function HandleEvent () {
+    const handleDemoClick = () => {
+        console.log("handdleDemoClick");
+    }
+    const handleClickParams = (fullname) => {
+        console.log(`Hello ${fullname}`);
+        
+    }
+
+
+    return (
+        <div>
+            <h1>HandleEvent</h1>
+
+            <button onClick={handleDemoClick}>Demo click</button>
+            <button onClick={() => handleClickParams("Thanh")}>Demo click params</button>
+        </div>
+    )
+}
